@@ -1,0 +1,10 @@
+profileName: profile-okd
+profileVersion: v0.1
+oeapi:
+  oeapiPath: ../base/oeapi
+  oeapiMinVersions:
+    - v6.1
+
+consumers:
+  - consumerName: consumer-okd
+    path: source/consumers/consumer-okd

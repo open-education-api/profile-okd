@@ -1,24 +1,46 @@
-# Compiled class file
-*.class
+# =========================
+# Editor / local tooling
+# =========================
+.vscode/
 
-# Log file
-*.log
+# =========================
+# macOS
+# =========================
+.DS_Store
+._*
 
-# BlueJ files
-*.ctxt
+# =========================
+# Windows
+# =========================
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
 
-# Mobile Tools for Java (J2ME)
-.mtj.tmp/
+# =========================
+# Tool-specific
+# =========================
+*.drawio.bkp
 
-# Package Files #
-*.jar
-*.war
-*.nar
-*.ear
-*.zip
-*.tar.gz
-*.rar
+# =========================
+# Vale-specific
+# =========================
+.vale.ini
+styles/
 
-# virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
-hs_err_pid*
-replay_pid*
+# =========================
+# Zudoku & Node
+# =========================
+dist/
+node_modules/
+
+# =========================
+# Vacuum
+# =========================
+vacuum-*
+
+# =========================
+# Generated and node files
+# =========================
+generated/
+package-lock.json
+
