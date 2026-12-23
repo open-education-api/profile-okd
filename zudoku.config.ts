@@ -1,5 +1,5 @@
 /**
- * Documentation site for the OKD profile of the OEAPI.
+ * Documentation site for the OKP profile of the OEAPI.
  *
  * - Guide pages:    *.mdx
  * - API Reference:  build/profile-okd.zudoku.json (made by `npm run build`)
@@ -26,7 +26,7 @@ const config: ZudokuConfig = {
   docs: oeapi.docs,
 
   site: {
-    title: "OEAPI profile OKD",
+    title: "OEAPI profile OKP",
   },
 
   navigation: [

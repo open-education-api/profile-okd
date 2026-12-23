@@ -2,7 +2,7 @@
   "name": "profile-okd",
   "private": true,
   "type": "module",
-  "description": "OEAPI profile for OKD",
+  "description": "OEAPI profile for OKP",
   "scripts": {
     "build": "node base/oeapi/scripts/overlay-merger.js profile-okd && mkdir -p build && ZUDOKU_PUBLIC_BASEPATH=/specification/consumers-and-profiles/profile-okd/unreleased node base/oeapi/scripts/build_oeapi.js profile-okd/generated/spec.yaml build/profile-okd.json build/profile-okd.yaml build/profile-okd.zudoku.json",
     "lint": "node base/oeapi/scripts/lint_oeapi.js",
