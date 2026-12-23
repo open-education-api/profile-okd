@@ -1,10 +1,10 @@
 {
-  "name": "profile-okd",
+  "name": "profile-okp",
   "private": true,
   "type": "module",
-  "description": "OEAPI profile for OKD",
+  "description": "OEAPI profile for OKP",
   "scripts": {
-    "build": "node base/oeapi/scripts/overlay-merger.js profile-okd && mkdir -p build && ZUDOKU_PUBLIC_BASEPATH=/specification/consumers-and-profiles/profile-okd/unreleased node base/oeapi/scripts/build_oeapi.js profile-okd/generated/spec.yaml build/profile-okd.json build/profile-okd.yaml build/profile-okd.zudoku.json",
+    "build": "node base/oeapi/scripts/overlay-merger.js profile-okp && mkdir -p build && ZUDOKU_PUBLIC_BASEPATH=/specification/consumers-and-profiles/profile-okp/unreleased node base/oeapi/scripts/build_oeapi.js profile-okp/generated/spec.yaml build/profile-okp.json build/profile-okp.yaml build/profile-okp.zudoku.json",
     "lint": "node base/oeapi/scripts/lint_oeapi.js",
     "lint:redocly": "node base/oeapi/scripts/lint_oeapi.js redocly",
     "lint:vacuum": "node base/oeapi/scripts/lint_oeapi.js vacuum",

@@ -1,4 +1,4 @@
-profileName: profile-okd
+profileName: profile-okp
 profileVersion: v0.1
 oeapi:
   oeapiPath: ../base/oeapi
@@ -6,5 +6,5 @@ oeapi:
     - v6.1
 
 consumers:
-  - consumerName: consumer-okd
-    path: source/consumers/consumer-okd
+  - consumerName: consumer-okp
+    path: source/consumers/consumer-okp
