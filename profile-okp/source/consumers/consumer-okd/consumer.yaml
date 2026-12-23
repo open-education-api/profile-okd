@@ -1,0 +1,5 @@
+consumerName: consumer-okp
+consumerKey: consumer-okp
+consumerVersion: v0.1
+oeapiMinVersions:
+  - v6.1

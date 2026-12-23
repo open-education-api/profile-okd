@@ -2,7 +2,7 @@
  * Documentation site for the OKP profile of the OEAPI.
  *
  * - Guide pages:    *.mdx
- * - API Reference:  build/profile-okd.zudoku.json (made by `npm run build`)
+ * - API Reference:  build/profile-okp.zudoku.json (made by `npm run build`)
  *
  * The theme is taken from the main OEAPI site (base/oeapi/zudoku.config.mjs),
  * so the profile looks like oeapi.eu and picks up its fixes when the submodule moves.
@@ -20,7 +20,7 @@ const config: ZudokuConfig = {
 
   // The GitHub Action sets the published path.
   basePath: process.env.ZUDOKU_PUBLIC_BASEPATH ??
-    "/specification/consumers-and-profiles/profile-okd/unreleased",
+    "/specification/consumers-and-profiles/profile-okp/unreleased",
   prerender: false,
 
   docs: oeapi.docs,
@@ -37,7 +37,7 @@ const config: ZudokuConfig = {
 
   apis: {
     type: "file",
-    input: "build/profile-okd.zudoku.json",
+    input: "build/profile-okp.zudoku.json",
     path: "api",
     options: {
       expandAllTags: false,
